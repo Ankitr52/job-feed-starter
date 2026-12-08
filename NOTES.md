@@ -5,3 +5,4 @@
 - Added: search() and GET /jobs (Flask), deployed on Render.
 - Moved conftest.py to the root because plain pytest -q failed.
 - Not done: no dedicated tests for search(); checked by hand.
+- Threw away: a temporary script I used to check search() by hand.
